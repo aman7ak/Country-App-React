@@ -1,0 +1,44 @@
+.shimmer-card {
+  height: 300px;
+}
+
+.shimmer-img,
+.shimmer-heading,
+.shimmer-para{
+  background-color: #c7c7c7ab;
+}
+
+main.dark .shimmer-card{
+  background-color: var(--background-color);
+}
+
+
+main.dark .shimmer-img,
+main.dark .shimmer-heading,
+main.dark .shimmer-para {
+  background-color: var(--elements-color);
+}
+
+.shimmer-img {
+  height: 50%;
+}
+
+.shimmer-heading {
+  height: 30px;
+}
+
+.shimmer-content {
+  padding: 8px;
+}
+
+.shimmer-para {
+  height: 18px;
+  margin: 8px 0;
+}
+
+.shimmer-para:nth-last-child(2){
+  width: 60%;
+}
+.shimmer-para:last-child{
+  width: 70%;
+}

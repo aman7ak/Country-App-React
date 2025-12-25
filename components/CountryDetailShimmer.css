@@ -1,0 +1,53 @@
+main.dark .country-shimmer-img,
+main.dark .details-heading-shimmer,
+main.dark .details-para-shimmer {
+  background-color: var(--elements-color);
+}
+
+.country-shimmer-img,
+.details-heading-shimmer,
+.details-para-shimmer {
+  background-color: #c7c7c7ab;
+}
+
+.country-shimmer-img {
+  height: 280px;
+  width: 40%;
+  border-radius: 8px;
+}
+
+.details-text-shimmer {
+  width: 60%;
+}
+
+.details-heading-shimmer {
+  height: 35px;
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.details-para-shimmer {
+  height: 20px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.details-para-shimmer:nth-last-child(2) {
+  width: 50%;
+}
+
+.details-para-shimmer:last-child {
+  width: 70%;
+}
+
+@media (max-width:850px) {
+  .country-shimmer-img {
+    width: 70%;
+  }
+}
+
+@media (max-width:550px) {
+  .country-shimmer-img {
+    width: 100%;
+  }
+}
